@@ -1,0 +1,35 @@
+:root {
+  /* Brand greens */
+  --green-900: #0a2e22;
+  --green-700: #0f4a35;
+  --green-500: #1b7a55;
+  --green-100: #ddefe5;
+
+  /* Warm neutrals */
+  --cream-50: #fffdf8;
+  --cream-100: #fbf6ec;
+  --cream-200: #f3ebda;
+
+  /* Accent */
+  --gold-400: #e8b84a;
+
+  /* Text and lines */
+  --ink-900: #14201a;
+  --ink-600: #4d5b53;
+  --line: rgba(10, 46, 34, 0.12);
+
+  /* Radii */
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-pill: 999px;
+
+  /* Elevation */
+  --shadow-soft: 0 12px 32px -14px rgba(10, 46, 34, 0.35);
+
+  /* Type and layout */
+  --font-body: 'Plus Jakarta Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --max-w: 1120px;
+  --nav-h: 68px;
+  --ease: cubic-bezier(0.2, 0.8, 0.2, 1);
+}
