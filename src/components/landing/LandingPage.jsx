@@ -1,15 +1,15 @@
-import HeroSection from './HeroSection';
-import HowItWorks from './HowItWorks';
-import SupportAmounts from './SupportAmounts';
-import FeatureGrid from './FeatureGrid';
-import FinalCTA from './FinalCTA';
-import Navbar from '../layout/Navbar';
-import Footer from '../layout/Footer';
-import '../styles/landing.css';
+import HeroSection from './HeroSection.jsx';
+import HowItWorks from './HowItWorks.jsx';
+import SupportAmounts from './SupportAmounts.jsx';
+import FeatureGrid from './FeatureGrid.jsx';
+import FinalCTA from './FinalCTA.jsx';
+
+import Navbar from '../layout/Navbar.jsx';
+import Footer from '../layout/Footer.jsx';
 
 export default function LandingPage() {
   return (
-    <div className="landing">
+    <>
       <Navbar />
       <main>
         <HeroSection />
@@ -19,6 +19,6 @@ export default function LandingPage() {
         <FinalCTA />
       </main>
       <Footer />
-    </div>
+    </>
   );
 }
