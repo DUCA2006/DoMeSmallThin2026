@@ -1,4 +1,4 @@
-.landing main { overflow-x: hidden; }
+.landing { overflow-x: hidden; }
 
 .section { padding: clamp(4rem, 8vw, 7rem) 0; position: relative; }
 .section--tinted { background: rgba(14, 77, 56, 0.04); }

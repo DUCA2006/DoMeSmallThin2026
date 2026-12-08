@@ -1,21 +1,24 @@
-import { Routes, Route } from 'react-router-dom'
-import Navbar from './components/layout/Navbar.jsx'
-import Footer from './components/layout/Footer.jsx'
-import LandingPage from './components/landing/LandingPage.jsx'
-import NotFound from './pages/NotFound.jsx'
+import HeroSection from './HeroSection';
+import HowItWorks from './HowItWorks';
+import SupportAmounts from './SupportAmounts';
+import FeatureGrid from './FeatureGrid';
+import FinalCTA from './FinalCTA';
+import Navbar from '../layout/Navbar';
+import Footer from '../layout/Footer';
+import '../../styles/landing.css';
 
-export default function App() {
+export default function LandingPage() {
   return (
-    <>
-      <a className="skip-link" href="#main">Skip to content</a>
+    <div className="landing">
       <Navbar />
-      <main id="main">
-        <Routes>
-          <Route path="/" element={<LandingPage />} />
-          <Route path="*" element={<NotFound />} />
-        </Routes>
+      <main>
+        <HeroSection />
+        <HowItWorks />
+        <SupportAmounts />
+        <FeatureGrid />
+        <FinalCTA />
       </main>
       <Footer />
-    </>
-  )
+    </div>
+  );
 }
