@@ -112,3 +112,12 @@ main {
     scroll-behavior: auto !important;
   }
 }
+
+
+
+.logo img {
+  width: auto;
+  max-width: 140px;
+  object-fit: contain;
+  border-radius: 6px;
+}
