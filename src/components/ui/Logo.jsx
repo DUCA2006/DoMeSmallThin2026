@@ -1,7 +1,7 @@
 import { Link } from 'react-router-dom';
 
 export default function Logo({ variant = 'full', className = '', linkTo = '/' }) {
-  const src = variant === 'mark' ? '/logo-mark.svg' : '/logo-full.svg';
+  const src = variant === 'mark' ? '/logo-mark.png' : '/logo-full.png';
   const alt = 'doMeSmallThing';
 
   return (
